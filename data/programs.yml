@@ -131,8 +131,8 @@
 - name: Season of KDE
   url: https://season.kde.org/
   org: KDE Community
-  timeline: "Applications due Jan 14 - Work: Jan 23 - Mar 20"
-  timeline_year: 2026
+  timeline: "Applications: Dec 15, 2026 - Jan 14, 2027 - Work: Jan 23 - Mar 20"
+  timeline_year: 2027
   stipend:
     unpaid: true
     note: Certificate and swag
