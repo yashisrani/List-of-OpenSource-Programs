@@ -260,6 +260,23 @@ A comprehensive, curated list of **active and relevant** open source programs, i
 - *Testing:* Report bugs, test new features
 - *Community:* Help answer questions, organize events
 
+#### Practical ways to get started
+
+| Contribution type | Example first contribution | What to include |
+| --- | --- | --- |
+| Documentation | Improve an unclear installation step | Explain the change and check the instructions |
+| Translation | Translate an existing help page | Follow the project's glossary and review process |
+| Design | Improve an existing icon or propose a clearer layout | Include a mockup and explain the accessibility benefits |
+| Testing | Reproduce a reported bug | Include reproduction steps, expected and actual results, and environment details |
+| Community | Answer a question or improve an FAQ | Link to relevant documentation and follow the code of conduct |
+
+1. Choose a project you use or want to learn about.
+2. Read its contribution guidelines and look for open issues related to your skills.
+3. Check whether someone is already working on the issue and ask the maintainers if needed.
+4. Make a small, focused contribution and follow the project's review process.
+
+For more guidance, see [How to Contribute to Open Source](https://opensource.guide/how-to-contribute/). Not every non-code contribution requires a pull request; follow the project's preferred workflow.
+
 ---
 
 ### 📚 Learning Path for Open Source
